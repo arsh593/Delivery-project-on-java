@@ -33,8 +33,8 @@ public class ConsoleInput {
         }
     }
     private static void validatePositiveNumber(double number) {
-        if (number <= 0 || !Double.isFinite(number)) {
-            throw new IllegalArgumentException("Число должно быть положительным и конечным");
+        if (number <= 0) {
+            throw new IllegalArgumentException("Число должно быть положительным");
         }
     }
 }

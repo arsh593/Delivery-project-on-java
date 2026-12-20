@@ -28,11 +28,3 @@ bin/
 
 ### Mac OS ###
 .DS_Store
-# Maven and local project files
-/target/
-/.idea/
-*.iml
-
-# Orders created when the application runs
-/orders.csv
-/orders.tmp
